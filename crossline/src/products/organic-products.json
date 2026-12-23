@@ -1,0 +1,173 @@
+[
+  {
+    "name": "Keeri Samba",
+    "category": "Rice",
+    "text": "Small round grain, the first choice for biryani and lamprais.",
+    "brands": ["araliya", "nipuna"],
+    "photos": {
+      "araliya": "/Araliya/Boiled Rice/supiri-kiiri-samba.png"
+    }
+  },
+  {
+    "name": "Red Nadu",
+    "category": "Rice",
+    "brands": ["araliya", "nipuna"],
+    "photos": {
+      "araliya": "/Araliya/Boiled Rice/supiri-rathu-nadu-sahal.png"
+    }
+  },
+  {
+    "name": "White Nadu",
+    "category": "Rice",
+    "brands": ["araliya", "nipuna"],
+    "photos": {
+      "araliya": "/Araliya/Boiled Rice/white-nadu.png"
+    }
+  },
+  {
+    "name": "Red Raw Rice",
+    "category": "Rice",
+    "text": "Unpolished red rice with the bran left on.",
+    "brands": ["araliya"],
+    "photos": {
+      "araliya": "/Araliya/Raw Rice/red-raw-rice.png"
+    }
+  },
+  {
+    "name": "Samba Raw Rice",
+    "category": "Rice",
+    "text": "Unparboiled samba rice.",
+    "brands": ["araliya"],
+    "photos": {
+      "araliya": "/Araliya/Raw Rice/samba-raw-rice.png"
+    }
+  },
+  {
+    "name": "White Raw Rice",
+    "category": "Rice",
+    "text": "Unparboiled white rice.",
+    "brands": ["araliya"],
+    "photos": {
+      "araliya": "/Araliya/Raw Rice/white-raw-rice.png"
+    }
+  },
+  {
+    "name": "Ceylon Cinnamon Sticks",
+    "category": "Spices",
+    "weight": "Net 250g",
+    "text": "True Ceylon cinnamon quills, hand-rolled and cut to length. Sweet aroma with negligible coumarin content.",
+    "brands": ["crossline", "freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Spices/Cinnamon-Sticks.png",
+      "wijaya": "/Wijaya Products/Seeds/Cinnamon-Sticks.webp"
+    },
+    "hiddenPhotos": {
+      "crossline": "/images/range-cinnamon.png"
+    }
+  },
+  {
+    "name": "Black Pepper",
+    "category": "Spices",
+    "text": "Whole and ground Ceylon pepper.",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Seeds/Pepper-Seed-100.webp"
+    }
+  },
+  {
+    "name": "Cloves",
+    "category": "Spices",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Seeds/Clove-25g.webp"
+    }
+  },
+  {
+    "name": "Cardamom",
+    "category": "Spices",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Seeds/Cardamom.webp"
+    }
+  },
+  {
+    "name": "Goraka",
+    "category": "Spices",
+    "text": "Dried garcinia for fish ambul thiyal.",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Seeds/Goraka-100g.webp"
+    }
+  },
+  {
+    "name": "Kithul Jaggery (Hakuru)",
+    "category": "Snacks & Sweets",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/other/Kithul-jaggery.png"
+    }
+  },
+  {
+    "name": "Kithul Treacle",
+    "category": "Snacks & Sweets",
+    "text": "For curd, pancakes and watalappan.",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/other/Kithul-Treacle.png"
+    }
+  },
+  {
+    "name": "Virgin Coconut Oil",
+    "category": "Jams, Sauces & Pickles",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/other/Virgin-Coconut-Oil.png"
+    }
+  },
+  {
+    "name": "Kurakkan Flour",
+    "category": "Flour & Grains",
+    "text": "Finger millet flour for roti, pittu and thalapa.",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Flour/Kurakkan.png",
+      "wijaya": "/Wijaya Products/Flour/Kurakkan.webp"
+    }
+  },
+  {
+    "name": "Gotukola Tea",
+    "category": "Tea & Coffee",
+    "text": "Herbal tea made with gotukola leaves.",
+    "brands": ["link"],
+    "photos": {
+      "link": "/Link Natural/Gotukola Tea/gotukola-tea.webp"
+    }
+  },
+  {
+    "name": "Samahan Herbal Drink",
+    "category": "Tea & Coffee",
+    "text": "Instant Ayurvedic herbal tea, a household staple in cold weather.",
+    "brands": ["link"],
+    "photos": {
+      "link": "/Link Natural/Samahan/samahan.webp"
+    }
+  },
+  {
+    "name": "Swastha Amurtha",
+    "category": "Tea & Coffee",
+    "text": "Ayurvedic herbal drink.",
+    "brands": ["link"],
+    "photos": {
+      "link": "/Link Natural/Swastha Amurtha/swastha-amurtha.webp"
+    }
+  },
+  {
+    "name": "Sri Lankan Black Tea",
+    "category": "Tea & Coffee",
+    "weight": "Net 500g",
+    "image": "/images/range-black-tea.png",
+    "text": "Strong, bright Ceylon hill country black tea crafted specifically for comforting plain tea or rich milk tea.",
+    "brands": ["crossline"],
+    "hidden": true
+  }
+]

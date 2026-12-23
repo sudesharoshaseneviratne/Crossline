@@ -1,0 +1,30 @@
+{
+  "products": [
+    { "name": "Supiri Keeri Samba", "image": "/images/product-keeri-samba.png" },
+    { "name": "Samba Rice", "image": "/images/product-samba-rice.png" },
+    { "name": "Red Nadu", "image": "/images/product-red-nadu.png" },
+    { "name": "White Nadu", "image": "/images/product-white-nadu.png" },
+    { "name": "Chilli Powder", "image": "/images/product-chilli-powder.png" },
+    { "name": "Chilli Pieces", "image": "/images/product-chilli-pieces.png" }
+  ],
+  "range": [
+    {
+      "name": "Sri Lankan Coffee",
+      "weight": "Net 200g",
+      "image": "/images/range-coffee.png",
+      "text": "Roasted Sri Lankan coffee beans with a rich, aromatic and smooth cup. Sealed with one way degas valve."
+    },
+    {
+      "name": "Sri Lankan Black Tea",
+      "weight": "Net 500g",
+      "image": "/images/range-black-tea.png",
+      "text": "Strong, bright Ceylon hill country black tea crafted specifically for comforting plain tea or rich milk tea."
+    },
+    {
+      "name": "Ceylon Cinnamon Sticks",
+      "weight": "Net 250g",
+      "image": "/images/range-cinnamon.png",
+      "text": "True Ceylon cinnamon quills, hand-rolled and cut to length. Sweet aroma with negligible coumarin content."
+    }
+  ]
+}

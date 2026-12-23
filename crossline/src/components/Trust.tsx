@@ -14,11 +14,11 @@ export function Trust() {
     <section className={sectionY}>
       <div className={`${containerWide} grid items-center gap-6 lg:grid-cols-[minmax(0,1fr)_546px]`}>
         <div>
-          <Eyebrow>Why Wholesale Clients Trust Us</Eyebrow>
+          <Eyebrow>Why Customers Trust Us</Eyebrow>
           <SectionTitle>
-            An export partner that works like part
+            From our hands in Colombo
             {' '}<br />
-            of your team
+            to your door
           </SectionTitle>
           <ul className="mt-10 grid max-w-[775px] gap-4 sm:grid-cols-2 lg:mt-[108px]">
             {TRUST_POINTS.map((t) => (

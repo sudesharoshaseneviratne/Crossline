@@ -1,4 +1,5 @@
-import { Brands, Products, Range } from './components/Catalog'
+import { Audiences } from './components/Audiences'
+import { Brands, Products } from './components/Catalog'
 import { Faq } from './components/Faq'
 import { Footer } from './components/Footer'
 import { Gateways } from './components/Gateways'
@@ -14,9 +15,11 @@ function App() {
       <Header />
       <main>
         <Hero />
+        <Audiences />
         <Products />
         <Brands />
-        <Range />
+        {/* Hidden for now: the Crossline range uses AI-generated pack images. Restore when real photos are ready. */}
+        {/* <Range /> */}
         <Gateways />
         <Shipping />
         <Trust />

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Nutmeg &amp; Mace">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#fcebe5"/><stop offset="1" stop-color="#eec2b6"/></radialGradient>
+    <filter id="blur" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <g transform="translate(200 206) scale(1.18) translate(-200 -206)">
+  <ellipse cx="200" cy="240" rx="150" ry="16" fill="#3a2a22" opacity="0.14" filter="url(#blur)"/>
+  <ellipse cx="200" cy="226" rx="150" ry="34" fill="#ffffff"/>
+  <ellipse cx="200" cy="226" rx="150" ry="34" fill="none" stroke="#e4ded4" stroke-width="2"/>
+  <ellipse cx="200" cy="228" rx="112" ry="23" fill="#f6f3ee"/>
+  <defs><radialGradient id="ball" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#a98a76"/><stop offset="1" stop-color="#55351f"/></radialGradient></defs><circle cx="160" cy="186" r="20" fill="url(#ball)"/><circle cx="200" cy="192" r="20" fill="url(#ball)"/><circle cx="240" cy="186" r="20" fill="url(#ball)"/><circle cx="180" cy="170" r="20" fill="url(#ball)"/><circle cx="222" cy="170" r="20" fill="url(#ball)"/><circle cx="200" cy="152" r="20" fill="url(#ball)"/><circle cx="140" cy="198" r="20" fill="url(#ball)"/><circle cx="260" cy="198" r="20" fill="url(#ball)"/></g>
+</svg>

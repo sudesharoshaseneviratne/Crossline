@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Canned Mackerel">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#eef2f7"/><stop offset="1" stop-color="#c9d3e2"/></radialGradient>
+    <filter id="blur" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <g transform="translate(200 180) scale(1.35) translate(-200 -180)">
+  <defs>
+    <linearGradient id="metal" x1="0" x2="1"><stop offset="0" stop-color="#a9aeb5"/><stop offset="0.45" stop-color="#f1f3f5"/><stop offset="1" stop-color="#9aa0a8"/></linearGradient>
+    <linearGradient id="label" x1="0" x2="1"><stop offset="0" stop-color="#204468"/><stop offset="0.45" stop-color="#446e98"/><stop offset="1" stop-color="#1d3f61"/></linearGradient>
+  </defs>
+  <ellipse cx="200" cy="252" rx="84" ry="12" fill="#3a2a22" opacity="0.14" filter="url(#blur)"/>
+  <path d="M138 116V236A62 15 0 0 0 262 236V116Z" fill="url(#metal)"/>
+  <rect x="138" y="134" width="124" height="96" fill="url(#label)"/>
+  <rect x="138" y="140" width="124" height="3" fill="#ffffff" opacity="0.5"/>
+  <rect x="138" y="221" width="124" height="3" fill="#ffffff" opacity="0.5"/>
+  <path d="M168 190Q186 172 222 184L238 174L234 190L238 206L222 196Q186 208 168 190Z" fill="#f4f1ea"/><circle cx="178" cy="188" r="2" fill="#2a5a8a"/>
+  <ellipse cx="200" cy="116" rx="62" ry="15" fill="#d9dde2" stroke="#a9aeb5" stroke-width="2"/>
+  <ellipse cx="200" cy="116" rx="50" ry="11" fill="none" stroke="#b5bac1" stroke-width="2"/>
+  <ellipse cx="216" cy="114" rx="10" ry="3" fill="#a9aeb5"/></g>
+</svg>

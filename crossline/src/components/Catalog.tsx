@@ -1,20 +1,20 @@
 import { BRANDS, PRODUCTS, RANGE } from '../data'
 import { button, container, sectionY } from '../styles'
 import { Icon } from './Icon'
-import { SectionLead, SectionTitle } from './ui'
+import { BrandLogo, SectionLead, SectionTitle } from './ui'
 
 export function Products() {
   return (
     <section className={sectionY} id="products">
       <div className={container}>
         <SectionTitle>
-          Wholesale Sri Lankan groceries,
+          Sri Lankan groceries,
           {' '}<br />
           packed for export
         </SectionTitle>
         <SectionLead>
-          Order in bulk or retail packs, under our label or the Sri Lankan brands your customers already know. Every
-          product is sourced, checked and packed for long transit.
+          Order a few packs for your kitchen or cartons for your shelves, from our own label or the Sri Lankan brands
+          you already know. Every product is sourced, checked and packed for long transit.
         </SectionLead>
         <ul className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 sm:gap-6 md:grid-cols-4 md:gap-y-12">
           {PRODUCTS.map((p) => (
@@ -37,27 +37,28 @@ export function Products() {
 }
 
 export function Brands() {
-  // Rendered twice so the marquee can loop seamlessly.
-  const strip = [...BRANDS, ...BRANDS]
+  // Only brands with a logo appear here. Rendered twice so the marquee can loop seamlessly.
+  const logos = BRANDS.filter((b) => b.logo)
+  const strip = [...logos, ...logos]
   return (
     <section className="pt-6 pb-16 sm:pb-[88px]" id="brands">
       <div className={container}>
         <SectionTitle center>
-          The brands your customers ask for,
+          The brands you grew up with,
           {' '}<br />
-          in the same shipment
+          in one shipment
         </SectionTitle>
         <div className="group mt-10 overflow-hidden bg-[#4d4442] py-5">
           <ul className="flex w-max gap-6 group-hover:[animation-play-state:paused] motion-safe:animate-marquee">
             {strip.map((b, i) => (
-              <li key={i} aria-hidden={i >= BRANDS.length} className="h-[88px] w-[138px] flex-none overflow-hidden rounded bg-white">
-                <img src={b.image} alt={b.name} loading="lazy" className="size-full object-cover" />
+              <li key={i} aria-hidden={i >= logos.length} className="flex-none">
+                <BrandLogo brand={b} className="h-[88px] w-[138px]" textClassName="text-[1.05rem]" />
               </li>
             ))}
           </ul>
         </div>
         <div className="mt-10 flex justify-center">
-          <a href="#range" className={button('brown', 'lg')}>
+          <a href="/all-products/" className={button('brown', 'lg')}>
             <Icon name="compass" /> See All Products
           </a>
         </div>
@@ -72,7 +73,7 @@ export function Range() {
       <div className={container}>
         <SectionTitle center>The Crossline Range- Ceylon Premium</SectionTitle>
         <SectionLead center>
-          Our own retail packs, filled in Sri Lanka and ready for your shelves. Resealable stand-up pouches with clear
+          Our own retail packs, filled in Sri Lanka and ready for your kitchen or your shelves. Resealable stand-up pouches with clear
           window, so shoppers can see the quality before they buy.
         </SectionLead>
         <ul className="mt-16 grid gap-6 sm:grid-cols-2 md:grid-cols-3">
@@ -106,7 +107,7 @@ export function Range() {
               brand.
             </p>
           </div>
-          <a href="#contact" className={`${button('brown', 'lg')} w-full sm:w-auto`}>
+          <a href="/all-products/" className={`${button('brown', 'lg')} w-full sm:w-auto`}>
             <Icon name="compass" /> See All Products
           </a>
         </div>

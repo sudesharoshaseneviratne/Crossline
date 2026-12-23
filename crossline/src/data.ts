@@ -1,18 +1,32 @@
+// Products live in the products/ folder. Edit those JSON files to add, remove or change products.
+import allProducts from './products/all-products.json'
+import brands from './products/brands.json'
+import catalog from './products/home.json'
+import organicProducts from './products/organic-products.json'
+
+// `id` is a section id on the home page, or the page name for links to other pages.
 export const NAV_LINKS = [
-  { id: 'products', label: 'Products' },
-  { id: 'brands', label: 'Brands' },
-  { id: 'range', label: 'All Products' },
-  { id: 'shipping', label: 'Shipping' },
-  { id: 'contact', label: 'Contact' },
-  { id: 'faq', label: 'FAQ' },
+  { id: 'all-products', label: 'Products', href: '/all-products/' },
+  { id: 'organic-products', label: 'Organic', href: '/organic-products/' },
+  { id: 'contact', label: 'Contact', href: '/#contact' },
 ] as const
+
+// Bottom app bar on phones. `id` works the same way as in NAV_LINKS; 'top' is the home page hero.
+export const APP_BAR_LINKS = [
+  { id: 'top', label: 'Home', href: '/#top', icon: 'home' },
+  { id: 'all-products', label: 'Products', href: '/all-products/', icon: 'grid' },
+  { id: 'organic-products', label: 'Organic', href: '/organic-products/', icon: 'leaf' },
+  { id: 'contact', label: 'Quote', href: '/#contact', icon: 'message' },
+] as const
+
+export type Page = 'home' | 'all-products' | 'organic-products'
 
 export const TOPBAR_ITEMS = [
   { icon: 'star', label: 'From Sri Lanka' },
   { icon: 'leaf', label: 'Ceylon Spices' },
   { icon: 'basket', label: 'Authentic Sri Lankan Groceries' },
   { icon: 'ship', label: 'Sea & Air Freight' },
-  { icon: 'badgeCheck', label: 'Direct Wholesale' },
+  { icon: 'badgeCheck', label: 'For Homes & Shops' },
 ] as const
 
 export const HERO_STATS = [
@@ -21,46 +35,43 @@ export const HERO_STATS = [
   { icon: 'archive', title: '1 Consolidated', text: 'Shipment for spices, dry fish & brands' },
 ] as const
 
-export const PRODUCTS = [
-  { name: 'Supiri Keeri Samba', image: '/images/product-keeri-samba.png' },
-  { name: 'Samba Rice', image: '/images/product-samba-rice.png' },
-  { name: 'Red Nadu', image: '/images/product-red-nadu.png' },
-  { name: 'White Nadu', image: '/images/product-white-nadu.png' },
-  { name: 'Chilli Powder', image: '/images/product-chilli-powder.png' },
-  { name: 'Chilli Pieces', image: '/images/product-chilli-pieces.png' },
-]
+export type Product = { name: string; image: string }
+export const PRODUCTS: Product[] = catalog.products
 
-export const BRANDS = [
-  { name: 'Araliya Rice Producers', image: '/images/brand-araliya.png' },
-  { name: 'Wijaya Products', image: '/images/brand-wijaya.png' },
-  { name: 'Matara Freelan', image: '/images/brand-freelan.png' },
-  { name: 'CBL Munchee', image: '/images/brand-munchee.png' },
-  { name: 'Maliban', image: '/images/brand-maliban.png' },
-  { name: 'Dilmah', image: '/images/brand-dilmah.png' },
-  { name: 'Raigam', image: '/images/brand-raigam.png' },
-  { name: 'Crossline', image: '/images/brand-crossline.png' },
-]
+// Brands live in products/brands.json. Products refer to a brand by its `id`.
+export type Brand = { id: string; name: string; logo?: string }
+export const BRANDS: Brand[] = brands
 
-export const RANGE = [
-  {
-    name: 'Sri Lankan Coffee',
-    weight: 'Net 200g',
-    image: '/images/range-coffee.png',
-    text: 'Roasted Sri Lankan coffee beans with a rich, aromatic and smooth cup. Sealed with one way degas valve.',
-  },
-  {
-    name: 'Sri Lankan Black Tea',
-    weight: 'Net 500g',
-    image: '/images/range-black-tea.png',
-    text: 'Strong, bright Ceylon hill country black tea crafted specifically for comforting plain tea or rich milk tea.',
-  },
-  {
-    name: 'Ceylon Cinnamon Sticks',
-    weight: 'Net 250g',
-    image: '/images/range-cinnamon.png',
-    text: 'True Ceylon cinnamon quills, hand-rolled and cut to length. Sweet aroma with negligible coumarin content.',
-  },
-]
+const brandsById = new Map(BRANDS.map((b) => [b.id, b]))
+
+/** Looks up a brand id from a product file. Unknown ids show as plain text. */
+export function getBrand(id: string): Brand {
+  const brand = brandsById.get(id)
+  if (!brand && import.meta.env.DEV) console.warn(`Unknown brand "${id}". Add it to src/products/brands.json.`)
+  return brand ?? { id, name: id }
+}
+
+export type RangeItem = { name: string; weight: string; image: string; text: string }
+export const RANGE: RangeItem[] = catalog.range
+
+/** One item, with every brand it is available in (brand ids from brands.json). */
+export type CatalogItem = {
+  name: string
+  category: string
+  image?: string
+  weight?: string
+  text?: string
+  brands?: string[]
+  /** A pack photo per brand id. The card shows one and lets shoppers switch between brands. */
+  photos?: Partial<Record<string, string>>
+  /** `"hidden": true` takes a product off the site without deleting it (JSON has no comments). */
+  hidden?: boolean
+  /** Brand photos parked off the site, e.g. AI mock-ups waiting for a real pack shot. Move one back into `photos` to show it. */
+  hiddenPhotos?: Partial<Record<string, string>>
+}
+const visible = (items: CatalogItem[]) => items.filter((item) => !item.hidden)
+export const ALL_PRODUCTS: CatalogItem[] = visible(allProducts)
+export const ORGANIC_PRODUCTS: CatalogItem[] = visible(organicProducts)
 
 export const GATEWAYS = [
   {
@@ -156,21 +167,25 @@ export const TRUST_POINTS = [
   {
     icon: 'sliders',
     title: 'Flexible order volume',
-    text: 'Start with a trial air cargo consignment and transition smoothly into regular shared or full container loads.',
+    text: 'Order for your family, start a trial consignment for your shop, or move up to regular shared and full container loads.',
   },
 ] as const
 
 export const FAQS = [
   {
-    q: 'What is the minimum order quantity (MOQ)?',
-    a: 'Trial orders start from around 100 kg by air or about 1 CBM in a shared sea container (LCL). You can mix spices, dry fish, rice and branded goods to reach the minimum.',
+    q: 'Can I order for my family, not a shop?',
+    a: 'Yes. Many of our customers are Sri Lankans living abroad who order for their own kitchens. Tell us what you would like and where you live, and we will quote the best way to send it.',
+  },
+  {
+    q: 'Is there a minimum order?',
+    a: 'For shops, trial orders start from around 100 kg by air or about 1 CBM in a shared sea container (LCL). You can mix spices, dry fish, rice and branded goods to reach it. For home orders, tell us what you need and we will advise the most economical way to ship it.',
   },
   {
     q: 'Which countries do you ship to?',
     a: 'We regularly ship to the UK and Europe, Australia and New Zealand, the Middle East and Gulf, Canada, the USA and Japan. Ask us about any other destination.',
   },
   {
-    q: 'Can you ship popular brands I already sell?',
+    q: 'Can you send the brands I already buy?',
     a: 'Yes. We source leading Sri Lankan brands such as Araliya, Wijaya, Freelan, Munchee, Maliban, Dilmah and Raigam and consolidate them with our own Crossline range.',
   },
   {
@@ -179,44 +194,62 @@ export const FAQS = [
   },
   {
     q: 'Do you offer organic products?',
-    a: 'Yes. We supply a certified organic range of Ceylon spices and tea. Tell us your market and we will confirm the certification that applies.',
+    a: 'Yes. Our organic range is grown with cow dung, compost and other natural fertilisers, with no chemical fertilisers or pesticides. Tell us your market and we will confirm the paperwork it needs.',
   },
   {
-    q: 'What are your international payment terms?',
-    a: 'New buyers usually pay by bank transfer (T/T) with a deposit on order and the balance before shipping. Letters of credit are available for larger, regular orders.',
+    q: 'How do I pay?',
+    a: 'New shop customers usually pay by bank transfer (T/T) with a deposit on order and the balance before shipping. Letters of credit are available for larger, regular orders.',
   },
 ]
 
-export const QUOTE_CATEGORIES = [
-  'Ceylon Cinnamon',
-  'Cloves',
-  'Black Pepper',
-  'Dry Fish & Maldive Fish',
-  'Sri Lankan Rice Varieties',
-  'Rice & Kurakkan Flour',
-  'Organic Range',
-  'Tea & Coffee',
-  'Sri Lankan Brands',
+// Quick quote: the choices shoppers tap instead of filling in a form.
+// Products are the catalogue's own categories, so new categories show up here by themselves.
+export const QUOTE_PRODUCTS = [...new Set(ALL_PRODUCTS.map((p) => p.category)), 'Organic Range']
+
+export const QUOTE_DESTINATIONS = [
+  'UK & Europe',
+  'Australia & New Zealand',
+  'Middle East & Gulf',
+  'Canada & USA',
+  'Japan & Asia',
+  'Somewhere else',
 ]
 
-export const SHIPPING_OPTIONS = [
-  'Sea Freight (LCL Shared Container)',
-  'Sea Freight (FCL 20ft / 40ft)',
-  'Air Freight (Scheduled Cargo)',
-  'Not sure yet, advise me',
-]
+// Who the order is for. Families abroad and overseas shops both order from the site.
+export const QUOTE_AUDIENCES = [
+  { id: 'home', label: 'My home', detail: 'For me and my family' },
+  { id: 'shop', label: 'My shop', detail: 'To sell in my shop or business' },
+] as const
+export type Audience = (typeof QUOTE_AUDIENCES)[number]['id']
 
-export const VOLUME_OPTIONS = [
-  '100 - 500 kg (Sample / Small Shop)',
-  '500 kg - 2 tonnes (Regular Shop)',
-  '2 - 10 tonnes (Distributor)',
-  'Full container (10+ tonnes)',
+// Order sizes depend on who the order is for.
+export const QUOTE_VOLUMES: Record<Audience, { label: string; detail: string }[]> = {
+  home: [
+    { label: 'A few packs', detail: 'Up to 10 kg' },
+    { label: 'A big box', detail: '10 – 30 kg' },
+    { label: 'Large family order', detail: '30 kg +' },
+  ],
+  shop: [
+    { label: 'Trial order', detail: '100 – 500 kg' },
+    { label: 'Small shop', detail: '500 kg – 2 tonnes' },
+    { label: 'Distributor', detail: '2 – 10 tonnes' },
+    { label: 'Full container', detail: '10+ tonnes' },
+  ],
+}
+
+export const QUOTE_SHIPPING = [
+  { label: 'Sea freight', detail: 'Lowest cost' },
+  { label: 'Air freight', detail: 'Fastest' },
+  { label: 'Not sure', detail: 'Advise me' },
 ]
 
 export const CONTACT = {
   phone: '+94 (11) 244 8920',
   phoneHref: 'tel:+94112448920',
   whatsappHref: 'https://wa.me/94112448920',
+  // Number and opening message for the floating WhatsApp chat button (digits only, with country code).
+  whatsappChatNumber: '94718824111',
+  whatsappChatMessage: "Hi! I'm interested in your products. Can you help me?",
   email: 'procurements@crosslineceylon.com',
   address: ['Crossline Export Terminal', 'Marine Drive Logistics Corridor', 'Colombo 01, Sri Lanka'],
 }

@@ -31,6 +31,15 @@
       transform: translateX(calc(-50% - 12px));
     }
   }
+
+  /* Top red bar on phones: two identical copies, so moving by half loops seamlessly. */
+  --animate-ticker: ticker 22s linear infinite;
+
+  @keyframes ticker {
+    to {
+      transform: translateX(-50%);
+    }
+  }
 }
 
 @layer base {
@@ -46,6 +55,12 @@
     line-height: 1.5;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    /* Room for the bottom app bar on phones. */
+    padding-bottom: calc(64px + env(safe-area-inset-bottom));
+
+    @media (width >= 60rem) {
+      padding-bottom: 0;
+    }
   }
 
   :focus-visible {
@@ -99,4 +114,10 @@
   -webkit-mask-composite: source-in;
   mask-image: linear-gradient(to right, transparent 0%, #000 28%), linear-gradient(to top, transparent 0%, #000 18%);
   mask-composite: intersect;
+}
+
+@utility bg-organic {
+  background:
+    radial-gradient(ellipse 55% 60% at 85% 0%, rgb(143 174 95 / 0.35), transparent 70%),
+    linear-gradient(180deg, #e8efe0 0%, #eef1ea 60%, var(--color-page) 100%);
 }

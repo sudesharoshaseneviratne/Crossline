@@ -8,13 +8,13 @@ export function Gateways() {
       <div className={container}>
         <Eyebrow>Global Diaspora Gateways</Eyebrow>
         <SectionTitle>
-          Serving Sri Lankan shops wherever the
+          Shipping to Sri Lankans wherever
           {' '}<br />
-          community lives
+          they live
         </SectionTitle>
         <SectionLead>
-          Sri Lankans abroad want the exact taste of the rice, spices and dry fish they grew up with. We keep the
-          specialist grocery shops that serve them fully stocked year-round.
+          Sri Lankans abroad want the exact taste of the rice, spices and dry fish they grew up with. We ship it to their
+          homes, and keep the shops that serve them stocked year-round.
         </SectionLead>
         <ul className="mt-[72px] grid gap-6 sm:grid-cols-2 md:grid-cols-4">
           {GATEWAYS.map((g) => (

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Canned Polos (Young Jackfruit)">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#eef2f7"/><stop offset="1" stop-color="#c9d3e2"/></radialGradient>
+    <filter id="blur" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <g transform="translate(200 180) scale(1.35) translate(-200 -180)">
+  <defs>
+    <linearGradient id="metal" x1="0" x2="1"><stop offset="0" stop-color="#a9aeb5"/><stop offset="0.45" stop-color="#f1f3f5"/><stop offset="1" stop-color="#9aa0a8"/></linearGradient>
+    <linearGradient id="label" x1="0" x2="1"><stop offset="0" stop-color="#3b5c20"/><stop offset="0.45" stop-color="#648a44"/><stop offset="1" stop-color="#37551d"/></linearGradient>
+  </defs>
+  <ellipse cx="200" cy="252" rx="84" ry="12" fill="#3a2a22" opacity="0.14" filter="url(#blur)"/>
+  <path d="M138 116V236A62 15 0 0 0 262 236V116Z" fill="url(#metal)"/>
+  <rect x="138" y="134" width="124" height="96" fill="url(#label)"/>
+  <rect x="138" y="140" width="124" height="3" fill="#ffffff" opacity="0.5"/>
+  <rect x="138" y="221" width="124" height="3" fill="#ffffff" opacity="0.5"/>
+  <ellipse cx="200" cy="190" rx="28" ry="22" fill="#c9b04a"/><circle cx="191.6" cy="201.4" r="2" fill="#8a7a2a"/><circle cx="182.2" cy="177.9" r="2" fill="#8a7a2a"/><circle cx="195.1" cy="188.6" r="2" fill="#8a7a2a"/><circle cx="213.2" cy="181.1" r="2" fill="#8a7a2a"/><circle cx="204.3" cy="181.1" r="2" fill="#8a7a2a"/><circle cx="198.5" cy="195.1" r="2" fill="#8a7a2a"/><circle cx="188.5" cy="199.7" r="2" fill="#8a7a2a"/><circle cx="199.5" cy="197.8" r="2" fill="#8a7a2a"/><circle cx="197.6" cy="192.1" r="2" fill="#8a7a2a"/><circle cx="207.1" cy="201.4" r="2" fill="#8a7a2a"/><circle cx="186.6" cy="179.1" r="2" fill="#8a7a2a"/><circle cx="192.2" cy="175.3" r="2" fill="#8a7a2a"/><circle cx="182" cy="198.6" r="2" fill="#8a7a2a"/><circle cx="184.9" cy="187.8" r="2" fill="#8a7a2a"/><path d="M200 168Q206 160 214 162" stroke="#4f7a2a" stroke-width="3" fill="none"/>
+  <ellipse cx="200" cy="116" rx="62" ry="15" fill="#d9dde2" stroke="#a9aeb5" stroke-width="2"/>
+  <ellipse cx="200" cy="116" rx="50" ry="11" fill="none" stroke="#b5bac1" stroke-width="2"/>
+  <ellipse cx="216" cy="114" rx="10" ry="3" fill="#a9aeb5"/></g>
+</svg>

@@ -14,7 +14,7 @@ export function Shipping() {
       <div className={container}>
         <SectionTitle>Choose the shipping that fits your order</SectionTitle>
         <SectionLead dark>
-          Small shop or large distributor, we match the freight mode to your volume, shelf-life demands, and timing.
+          A box for your family or a container for your shop, we match the freight to your order size, shelf life and timing.
         </SectionLead>
 
         <div className="mt-16 grid items-start gap-6 lg:grid-cols-[324px_1fr]">

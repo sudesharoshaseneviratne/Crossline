@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Faluda Syrup">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#edf5f6"/><stop offset="1" stop-color="#c4dde2"/></radialGradient>
+    <filter id="blur" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <g transform="translate(200 160) scale(1.17) translate(-200 -160)">
+  <defs>
+    <linearGradient id="liquid" x1="0" x2="1"><stop offset="0" stop-color="#ad3755"/><stop offset="0.45" stop-color="#de6180"/><stop offset="1" stop-color="#9c324c"/></linearGradient>
+    <clipPath id="bclip"><path d="M180 70H220V100Q258 118 258 158V240Q258 254 244 254H156Q142 254 142 240V158Q142 118 180 100Z"/></clipPath>
+  </defs>
+  <ellipse cx="200" cy="258" rx="74" ry="12" fill="#3a2a22" opacity="0.14" filter="url(#blur)"/>
+  <path d="M180 70H220V100Q258 118 258 158V240Q258 254 244 254H156Q142 254 142 240V158Q142 118 180 100Z" fill="#ffffff" opacity="0.5"/>
+  <g clip-path="url(#bclip)"><rect x="140" y="112" width="120" height="146" fill="url(#liquid)"/></g>
+  <rect x="142" y="166" width="116" height="50" fill="#f7f1e3"/>
+  <rect x="142" y="172" width="116" height="2" fill="#f4f1ea" opacity="0.7"/>
+  <rect x="142" y="208" width="116" height="2" fill="#f4f1ea" opacity="0.7"/>
+  <circle cx="200" cy="190" r="11" fill="#d8456a"/>
+  <path d="M180 70H220V100Q258 118 258 158V240Q258 254 244 254H156Q142 254 142 240V158Q142 118 180 100Z" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.8"/>
+  <path d="M156 132Q156 120 166 114V240" stroke="#ffffff" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.35"/>
+  <rect x="174" y="54" width="52" height="20" rx="4" fill="#f4f1ea"/>
+  <rect x="174" y="54" width="52" height="6" rx="3" fill="#ffffff" opacity="0.25"/></g>
+</svg>

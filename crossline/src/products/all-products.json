@@ -1,0 +1,960 @@
+[
+  {
+    "name": "Keeri Samba",
+    "category": "Rice",
+    "text": "Small round grain, the first choice for biryani and lamprais.",
+    "brands": ["araliya", "nipuna"],
+    "photos": {
+      "araliya": "/Araliya/Boiled Rice/supiri-kiiri-samba.png"
+    }
+  },
+  {
+    "name": "Samba Rice",
+    "category": "Rice",
+    "text": "Everyday short grain rice for rice and curry.",
+    "brands": ["araliya", "nipuna"],
+    "photos": {
+      "araliya": "/Araliya/Boiled Rice/samba rice.png"
+    }
+  },
+  {
+    "name": "Red Nadu",
+    "category": "Rice",
+    "brands": ["araliya", "nipuna"],
+    "photos": {
+      "araliya": "/Araliya/Boiled Rice/supiri-rathu-nadu-sahal.png"
+    }
+  },
+  {
+    "name": "White Nadu",
+    "category": "Rice",
+    "brands": ["araliya", "nipuna"],
+    "photos": {
+      "araliya": "/Araliya/Boiled Rice/white-nadu.png"
+    }
+  },
+  {
+    "name": "Red Raw Rice",
+    "category": "Rice",
+    "text": "Unpolished red rice with the bran left on.",
+    "brands": ["araliya"],
+    "photos": {
+      "araliya": "/Araliya/Raw Rice/red-raw-rice.png"
+    }
+  },
+  {
+    "name": "Samba Raw Rice",
+    "category": "Rice",
+    "text": "Unparboiled samba rice.",
+    "brands": ["araliya"],
+    "photos": {
+      "araliya": "/Araliya/Raw Rice/samba-raw-rice.png"
+    }
+  },
+  {
+    "name": "White Raw Rice",
+    "category": "Rice",
+    "text": "Unparboiled white rice.",
+    "brands": ["araliya"],
+    "photos": {
+      "araliya": "/Araliya/Raw Rice/white-raw-rice.png"
+    }
+  },
+  {
+    "name": "Red Rice Flour (Roasted)",
+    "category": "Flour & Grains",
+    "text": "For string hoppers, pittu and hoppers.",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Flour/String Hopper – Red Kakulu.png",
+      "wijaya": "/Wijaya Products/Flour/Red-String-hoppers.webp"
+    }
+  },
+  {
+    "name": "White Rice Flour (Roasted)",
+    "category": "Flour & Grains",
+    "text": "For string hoppers, pittu and hoppers.",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Flour/String Hoppers – White Kakulu.png",
+      "wijaya": "/Wijaya Products/Flour/string hoppers - white rice.webp"
+    }
+  },
+  {
+    "name": "Kurakkan Flour",
+    "category": "Flour & Grains",
+    "text": "Finger millet flour for roti, pittu and thalapa.",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Flour/Kurakkan.png",
+      "wijaya": "/Wijaya Products/Flour/Kurakkan.webp"
+    }
+  },
+  {
+    "name": "Atta Flour",
+    "category": "Flour & Grains",
+    "text": "Wholemeal wheat flour for roti.",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Flour/Atta-Piti.png",
+      "wijaya": "/Wijaya Products/Flour/atta flour.jpg"
+    }
+  },
+  {
+    "name": "Gram Flour",
+    "category": "Flour & Grains",
+    "text": "For vadai, pakoda and mixture.",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Flour/Gram-Flour.png"
+    }
+  },
+  {
+    "name": "Ulundu Flour",
+    "category": "Flour & Grains",
+    "text": "For ulundu vadai and thosai.",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Flour/Ulundu-Flour.webp",
+      "wijaya": "/Wijaya Products/Flour/Undu-Flour-2.webp"
+    }
+  },
+  {
+    "name": "Thosai Mix",
+    "category": "Flour & Grains",
+    "text": "Ready mix for thosai.",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Flour/Thosai-Mixture.png"
+    }
+  },
+  {
+    "name": "Sago",
+    "category": "Flour & Grains",
+    "text": "For sago pudding and kanda.",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Beverages/Sagos.png",
+      "wijaya": "/Wijaya Products/other/sago.webp"
+    }
+  },
+  {
+    "name": "Chilli Powder",
+    "category": "Spices",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Spices/Chilli-Powder1.png",
+      "wijaya": "/Wijaya Products/Spices/chilli-powder.webp"
+    }
+  },
+  {
+    "name": "Chilli Pieces",
+    "category": "Spices",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Spices/Chilli-Pieces.png",
+      "wijaya": "/Wijaya Products/Spices/Chilli-Pieces.webp"
+    }
+  },
+  {
+    "name": "Roasted Curry Powder",
+    "category": "Curry Powders & Masalas",
+    "text": "Dark roasted blend for meat and fish curries.",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Special Spices Mixtures/Roasteds-Curry-Powder.png",
+      "wijaya": "/Wijaya Products/Spices/Roasted-Curry-Powder.webp"
+    }
+  },
+  {
+    "name": "Unroasted Curry Powder",
+    "category": "Curry Powders & Masalas",
+    "text": "Light blend for vegetable curries and dhal.",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Special Spices Mixtures/Curry-Powder.webp",
+      "wijaya": "/Wijaya Products/Spices/Curry-Powder.webp"
+    }
+  },
+  {
+    "name": "Meat Curry Powder",
+    "category": "Curry Powders & Masalas",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Special Spices Mixtures/Meat-Curry-Powder-Mixture.png",
+      "wijaya": "/Wijaya Products/Spices/Meat-Curry-powder.webp"
+    }
+  },
+  {
+    "name": "Fish Curry Powder",
+    "category": "Curry Powders & Masalas",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Special Spices Mixtures/Fish-Curry-Mixture.png",
+      "wijaya": "/Wijaya Products/Spices/fish curry powder.jpg"
+    }
+  },
+  {
+    "name": "Red Fish Curry Powder",
+    "category": "Curry Powders & Masalas",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Spices/fish curry powder 2.jpg"
+    }
+  },
+  {
+    "name": "Jaffna Curry Powder",
+    "category": "Curry Powders & Masalas",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Spices/Jaffna-Curry.webp"
+    }
+  },
+  {
+    "name": "Fish Ambul Thiyal Mix",
+    "category": "Curry Powders & Masalas",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/Special Spices Mixtures/Malu-Ambulthiyal.png"
+    }
+  },
+  {
+    "name": "Dhal & Potato Curry Mix",
+    "category": "Curry Powders & Masalas",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/Special Spices Mixtures/Dhal-Potatoes-Curry-Mix.png"
+    }
+  },
+  {
+    "name": "Vegetable Curry Mix",
+    "category": "Curry Powders & Masalas",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/Special Spices Mixtures/Vegetable-Curry-Mixtures.png"
+    }
+  },
+  {
+    "name": "Biriyani Masala",
+    "category": "Curry Powders & Masalas",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Spices/Biriyani-Masala.webp"
+    }
+  },
+  {
+    "name": "Chicken Masala",
+    "category": "Curry Powders & Masalas",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Spices/Chicken-Masala.webp"
+    }
+  },
+  {
+    "name": "Fish Masala",
+    "category": "Curry Powders & Masalas",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Spices/Fish-Masala.png"
+    }
+  },
+  {
+    "name": "Garam Masala",
+    "category": "Curry Powders & Masalas",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Spices/Garam-Masala.webp"
+    }
+  },
+  {
+    "name": "Salt & Pepper Mix",
+    "category": "Curry Powders & Masalas",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/Special Spices Mixtures/salt-pepper-spicy.png"
+    }
+  },
+  {
+    "name": "Salt, Chilli & Pepper Mix",
+    "category": "Curry Powders & Masalas",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/Special Spices Mixtures/salt-chilli-pepper-spicy.png"
+    }
+  },
+  {
+    "name": "Salt, Pepper & Ginger Mix",
+    "category": "Curry Powders & Masalas",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/Special Spices Mixtures/salt-pepper-ginger-spicy.png"
+    }
+  },
+  {
+    "name": "Turmeric Powder",
+    "category": "Spices",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Spices/Turmeric-Powder.png",
+      "wijaya": "/Wijaya Products/Spices/Tumiric-Powder.webp"
+    }
+  },
+  {
+    "name": "Roasted Chilli Powder",
+    "category": "Spices",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Spices/roasted chilli powder.jpg"
+    }
+  },
+  {
+    "name": "Pepper Powder",
+    "category": "Spices",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Spices/Pepper-Powder.png",
+      "wijaya": "/Wijaya Products/Spices/Papper-Powder.webp"
+    }
+  },
+  {
+    "name": "Cinnamon Powder",
+    "category": "Spices",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Spices/Cinnamon-Powder.png",
+      "wijaya": "/Wijaya Products/Spices/cinamon powder.webp"
+    }
+  },
+  {
+    "name": "Cumin Powder",
+    "category": "Spices",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Spices/cumin powder.jpg"
+    }
+  },
+  {
+    "name": "Mustard Powder",
+    "category": "Spices",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Spices/Mustard-Powder.png",
+      "wijaya": "/Wijaya Products/Spices/Musted-Powder.webp"
+    }
+  },
+  {
+    "name": "Garlic Powder",
+    "category": "Spices",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Spices/Garlic-Box.webp"
+    }
+  },
+  {
+    "name": "Ceylon Cinnamon Sticks",
+    "category": "Spices",
+    "weight": "Net 250g",
+    "text": "True Ceylon cinnamon quills, hand-rolled and cut to length. Sweet aroma with negligible coumarin content.",
+    "brands": ["crossline", "freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Spices/Cinnamon-Sticks.png",
+      "wijaya": "/Wijaya Products/Seeds/Cinnamon-Sticks.webp"
+    },
+    "hiddenPhotos": {
+      "crossline": "/images/range-cinnamon.png"
+    }
+  },
+  {
+    "name": "Black Pepper",
+    "category": "Spices",
+    "text": "Whole and ground Ceylon pepper.",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Seeds/Pepper-Seed-100.webp"
+    }
+  },
+  {
+    "name": "Cloves",
+    "category": "Spices",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Seeds/Clove-25g.webp"
+    }
+  },
+  {
+    "name": "Cardamom",
+    "category": "Spices",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Seeds/Cardamom.webp"
+    }
+  },
+  {
+    "name": "Goraka",
+    "category": "Spices",
+    "text": "Dried garcinia for fish ambul thiyal.",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Seeds/Goraka-100g.webp"
+    }
+  },
+  {
+    "name": "Goraka Cream",
+    "category": "Spices",
+    "text": "Ready goraka paste for fish ambul thiyal.",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Spices/Gamboge-Cream.png",
+      "wijaya": "/Wijaya Products/other/goraka cream.jpg"
+    }
+  },
+
+  {
+    "name": "Mustard Seeds",
+    "category": "Spices",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Spices/Mustard-Seeds.png",
+      "wijaya": "/Wijaya Products/Seeds/mustard.jpg"
+    }
+  },
+  {
+    "name": "Fenugreek",
+    "category": "Spices",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Spices/Rosted .Fenugree.png",
+      "wijaya": "/Wijaya Products/Seeds/Fenugreek.webp"
+    }
+  },
+  {
+    "name": "Coriander Seeds",
+    "category": "Spices",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Spices/Coriander-Seed.png",
+      "wijaya": "/Wijaya Products/Seeds/Coriander-seed.webp"
+    }
+  },
+  {
+    "name": "Cumin Seeds",
+    "category": "Spices",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Spices/Cumin-Seed.png",
+      "wijaya": "/Wijaya Products/Seeds/Cuminseed.webp"
+    }
+  },
+  {
+    "name": "Fennel Seeds",
+    "category": "Spices",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Spices/Fennel-Seeds.png",
+      "wijaya": "/Wijaya Products/Seeds/Fennel seed.jpg"
+    }
+  },
+  {
+    "name": "Dill Seeds",
+    "category": "Spices",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/Spices/Dill-Seeds.png"
+    }
+  },
+  {
+    "name": "Sesame Seeds",
+    "category": "Spices",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/other/sesame-seed.png"
+    }
+  },
+  {
+    "name": "Sri Lankan Black Tea",
+    "category": "Tea & Coffee",
+    "weight": "Net 500g",
+    "text": "Strong, bright Ceylon hill country black tea crafted specifically for comforting plain tea or rich milk tea.",
+    "brands": ["crossline", "dilmah", "akbar", "mlesna", "watawala", "wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Beverages/wijaya-new-tea-packet.png"
+    },
+    "hiddenPhotos": {
+      "crossline": "/images/range-black-tea.png"
+    }
+  },
+  {
+    "name": "BOPF Tea",
+    "category": "Tea & Coffee",
+    "text": "Strong broken orange pekoe fannings for milk tea.",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Beverages/BOPF.png"
+    }
+  },
+  {
+    "name": "Ceylon Green Tea",
+    "category": "Tea & Coffee",
+    "brands": ["dilmah"],
+    "photos": {
+      "dilmah": "/Dilmah/Green Tea/Ceylon_pure_Green_Tea_-_String_Tag_Bags.png"
+    }
+  },
+  {
+    "name": "Green Tea with Ginger",
+    "category": "Tea & Coffee",
+    "brands": ["dilmah"],
+    "photos": {
+      "dilmah": "/Dilmah/Green Tea/Ceylon_Green_Tea_with_ginger -_String_Tag_Bags.png"
+    }
+  },
+  {
+    "name": "Green Tea with Soursop",
+    "category": "Tea & Coffee",
+    "brands": ["dilmah"],
+    "photos": {
+      "dilmah": "/Dilmah/Green Tea/Green_Tea_With_SourSop.png"
+    }
+  },
+  {
+    "name": "Moroccan Mint Green Tea",
+    "category": "Tea & Coffee",
+    "brands": ["dilmah"],
+    "photos": {
+      "dilmah": "/Dilmah/Green Tea/t-Series-Morrocan-Mint.jpeg"
+    }
+  },
+  {
+    "name": "Samahan Herbal Drink",
+    "category": "Tea & Coffee",
+    "text": "Instant Ayurvedic herbal tea, a household staple in cold weather.",
+    "brands": ["link"],
+    "photos": {
+      "link": "/Link Natural/Samahan/samahan.webp"
+    }
+  },
+  {
+    "name": "Gotukola Tea",
+    "category": "Tea & Coffee",
+    "text": "Herbal tea made with gotukola leaves.",
+    "brands": ["link"],
+    "photos": {
+      "link": "/Link Natural/Gotukola Tea/gotukola-tea.webp"
+    }
+  },
+  {
+    "name": "Swastha Amurtha",
+    "category": "Tea & Coffee",
+    "text": "Ayurvedic herbal drink.",
+    "brands": ["link"],
+    "photos": {
+      "link": "/Link Natural/Swastha Amurtha/swastha-amurtha.webp"
+    }
+  },
+
+  {
+    "name": "Sri Lankan Coffee",
+    "category": "Tea & Coffee",
+    "weight": "Net 200g",
+    "text": "Roasted Sri Lankan coffee beans with a rich, aromatic and smooth cup. Sealed with one way degas valve.",
+    "brands": ["crossline", "harischandra", "freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Beverages/Coffee-Powder.png",
+      "wijaya": "/Wijaya Products/Beverages/coffee.png"
+    },
+    "hiddenPhotos": {
+      "crossline": "/images/range-coffee.png"
+    }
+  },
+  {
+    "name": "Cream Crackers",
+    "category": "Biscuits",
+    "text": "Munchee Super Cream Cracker and Maliban Cream Crackers.",
+    "brands": ["munchee", "maliban"],
+    "photos": {
+      "munchee": "/Munchee/super-cream-cracker.jpg",
+      "maliban": "/Maliban/cream-cracker.jpg"
+    }
+  },
+  {
+    "name": "Bran Crackers",
+    "category": "Biscuits",
+    "brands": ["maliban"],
+    "photos": {
+      "maliban": "/Maliban/bran-cracker.png"
+    }
+  },
+  {
+    "name": "Potato Crackers",
+    "category": "Biscuits",
+    "brands": ["munchee"],
+    "photos": {
+      "munchee": "/Munchee/potato-cracker.jpeg"
+    }
+  },
+  {
+    "name": "Lemon Puff",
+    "category": "Biscuits",
+    "brands": ["munchee", "maliban"],
+    "photos": {
+      "munchee": "/Munchee/puff-chocolate-lemon.png",
+      "maliban": "/Maliban/lemon-puff.jpg"
+    }
+  },
+  {
+    "name": "Chocolate Puff",
+    "category": "Biscuits",
+    "brands": ["munchee", "maliban"],
+    "photos": {
+      "munchee": "/Munchee/puff-chocolate-lemon.png",
+      "maliban": "/Maliban/chocolate_puff.jpg"
+    }
+  },
+  {
+    "name": "White Chocolate Puff",
+    "category": "Biscuits",
+    "brands": ["maliban"],
+    "photos": {
+      "maliban": "/Maliban/white_chocolate_puff.jpg"
+    }
+  },
+
+  {
+    "name": "Milk Short Cake",
+    "category": "Biscuits",
+    "brands": ["munchee", "maliban"],
+    "photos": {
+      "munchee": "/Munchee/milk-short-cake-buscuits.jpg"
+    }
+  },
+  {
+    "name": "Ginger Biscuits",
+    "category": "Biscuits",
+    "brands": ["munchee"],
+    "photos": {
+      "munchee": "/Munchee/ginger-buscuits.jpg"
+    }
+  },
+  {
+    "name": "Hawaiian Cookies",
+    "category": "Biscuits",
+    "brands": ["munchee"],
+    "photos": {
+      "munchee": "/Munchee/hawaian-cookies.jpeg"
+    }
+  },
+
+  {
+    "name": "Nice Biscuits",
+    "category": "Biscuits",
+    "brands": ["munchee"],
+    "photos": {
+      "munchee": "/Munchee/nice.png"
+    }
+  },
+  {
+    "name": "Cheese Buttons",
+    "category": "Biscuits",
+    "text": "Bite-size cheese crackers.",
+    "brands": ["munchee"],
+    "photos": {
+      "munchee": "/Munchee/cheese-buttons.png"
+    }
+  },
+  {
+    "name": "Mixture",
+    "category": "Snacks & Sweets",
+    "text": "Spicy fried mix of gram flour noodles, peanuts and curry leaves.",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/Appetizers/Karakaras-Cocktail-Bite.png"
+    }
+  },
+  {
+    "name": "BBQ Batta",
+    "category": "Snacks & Sweets",
+    "text": "BBQ-flavoured crunchy bites.",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/Appetizers/BBQ-Batta.webp"
+    }
+  },
+  {
+    "name": "Cheese Batta",
+    "category": "Snacks & Sweets",
+    "text": "Cheese-flavoured crunchy bites.",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/Appetizers/Chees-Batta.webp"
+    }
+  },
+  
+  {
+    "name": "Kithul Jaggery (Hakuru)",
+    "category": "Snacks & Sweets",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/other/Kithul-jaggery.png"
+    }
+  },
+  {
+    "name": "Kithul Treacle",
+    "category": "Snacks & Sweets",
+    "text": "For curd, pancakes and watalappan.",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/other/Kithul-Treacle.png"
+    }
+  },
+
+
+  {
+    "name": "Noodles",
+    "category": "Instant Foods",
+    "text": "Instant kottu mee and dried noodles.",
+    "brands": ["prima", "harischandra", "freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/Noodles/normalNoodles.png"
+    }
+  },
+  {
+    "name": "Classic Noodles",
+    "category": "Instant Foods",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/Noodles/classic-noodles.png"
+    }
+  },
+  {
+    "name": "Vegetable Noodles",
+    "category": "Instant Foods",
+    "text": "Noodles with mixed vegetables.",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/Noodles/Vegetable-Noodles.png"
+    }
+  },
+  {
+    "name": "Soya Meat (Curry)",
+    "category": "Instant Foods",
+    "text": "Curry-flavoured soya chunks.",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Soya/Curry-Soya.png",
+      "wijaya": "/Wijaya Products/Soya/Curry-90.webp"
+    }
+  },
+  {
+    "name": "Soya Meat (Chicken)",
+    "category": "Instant Foods",
+    "text": "Chicken-flavoured soya chunks.",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Soya/Chicken-Flavour-Soya.png",
+      "wijaya": "/Wijaya Products/Soya/Chicken-90.webp"
+    }
+  },
+  {
+    "name": "Soya Meat (Roasted Chicken)",
+    "category": "Instant Foods",
+    "text": "Roasted chicken-flavoured soya chunks.",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/Soya/Roasted-Chicken-Flavour-Soya.png"
+    }
+  },
+  {
+    "name": "Soya Meat (Devilled Chicken)",
+    "category": "Instant Foods",
+    "text": "Devilled chicken-flavoured soya chunks.",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/Soya/D-Chicken-90-y.webp"
+    }
+  },
+  {
+    "name": "Soya Meat (Cuttlefish)",
+    "category": "Instant Foods",
+    "text": "Cuttlefish-flavoured soya chunks.",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Soya/Cuttlefish-Flavour-Soya.png",
+      "wijaya": "/Wijaya Products/Soya/Cuttelfish-90.webp"
+    }
+  },
+  {
+    "name": "Soya Meat (Prawns)",
+    "category": "Instant Foods",
+    "text": "Prawn-flavoured soya chunks.",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Soya/Prawns-Soya-60g.png",
+      "wijaya": "/Wijaya Products/Soya/Prawns-90-1.webp"
+    }
+  },
+  {
+    "name": "Soya Meat (Polos)",
+    "category": "Instant Foods",
+    "text": "Polos curry-flavoured soya chunks.",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Soya/Polos Soya.png",
+      "wijaya": "/Wijaya Products/Soya/Polos-90.webp"
+    }
+  },
+  {
+    "name": "Soya Meat (Maldive Fish)",
+    "category": "Instant Foods",
+    "text": "Soya chunks with Maldive fish.",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/Soya/Maldive-Fish-Soya.png"
+    }
+  },
+  {
+    "name": "Papadam",
+    "category": "Instant Foods",
+    "text": "Ready to fry.",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Appetizers/Special-Papadam.png",
+      "wijaya": "/Wijaya Products/other/Pappadam.webp"
+    }
+  },
+  {
+    "name": "Rasam",
+    "category": "Instant Foods",
+    "text": "Instant rasam in a cup.",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/Beverages/Rasam-Cup.png"
+    }
+  },
+
+  {
+    "name": "Maldive Fish Sambol",
+    "category": "Jams, Sauces & Pickles",
+    "text": "Ready-to-eat umbalakada sambol.",
+    "brands": ["freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/Appetizers/Mldives fish-Sambol.webp",
+      "wijaya": "/Wijaya Products/other/maldives fish sumbol.jpg"
+    }
+  },
+  {
+    "name": "Chilli Paste",
+    "category": "Jams, Sauces & Pickles",
+    "brands": ["wijaya"],
+    "photos": {
+      "wijaya": "/Wijaya Products/other/chilli-paste.png"
+    }
+  },
+  {
+    "name": "Soya Sauce",
+    "category": "Jams, Sauces & Pickles",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/other/soya source.png"
+    }
+  },
+  {
+    "name": "Vinegar",
+    "category": "Jams, Sauces & Pickles",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/other/Vinegar-Bottle.png"
+    }
+  },
+  {
+    "name": "Artificial Vinegar",
+    "category": "Jams, Sauces & Pickles",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/other/Artificial-Vinegar-Bottle.png"
+    }
+  },
+  {
+    "name": "Coconut Oil",
+    "category": "Jams, Sauces & Pickles",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/other/WhiteCoconut.png"
+    }
+  },
+  {
+    "name": "Virgin Coconut Oil",
+    "category": "Jams, Sauces & Pickles",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/other/Virgin-Coconut-Oil.png"
+    }
+  },
+  {
+    "name": "Table Salt",
+    "category": "Jams, Sauces & Pickles",
+    "brands": ["raigam", "freelan", "wijaya"],
+    "photos": {
+      "freelan": "/Matara Freelan/other/Salt.png",
+      "wijaya": "/Wijaya Products/other/salt.jpg"
+    }
+  },
+  {
+    "name": "Crystal Salt",
+    "category": "Jams, Sauces & Pickles",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/other/Salt-Crystal.png"
+    }
+  },
+  {
+    "name": "Ginger Beer",
+    "category": "Drinks & Dairy",
+    "brands": ["elephant-house"],
+    "photos": {
+      "elephant-house": "/Elephant house/egb.png"
+    }
+  },
+  {
+    "name": "Cream Soda",
+    "category": "Drinks & Dairy",
+    "brands": ["elephant-house"],
+    "photos": {
+      "elephant-house": "/Elephant house/cream-soda.png"
+    }
+  },
+  {
+    "name": "Necto",
+    "category": "Drinks & Dairy",
+    "text": "Red fruit-flavoured soda.",
+    "brands": ["elephant-house"],
+    "photos": {
+      "elephant-house": "/Elephant house/necto.png"
+    }
+  },
+  {
+    "name": "Orange Crush",
+    "category": "Drinks & Dairy",
+    "brands": ["elephant-house"],
+    "photos": {
+      "elephant-house": "/Elephant house/orange-crush.png"
+    }
+  },
+  {
+    "name": "Lemonade",
+    "category": "Drinks & Dairy",
+    "brands": ["elephant-house"],
+    "photos": {
+      "elephant-house": "/Elephant house/lemonade-land.png"
+    }
+  },
+  
+  {
+    "name": "Barley Powder",
+    "category": "Drinks & Dairy",
+    "text": "Vanilla-flavoured barley drink.",
+    "brands": ["freelan"],
+    "photos": {
+      "freelan": "/Matara Freelan/Beverages/Barley-Vanila.webp"
+    }
+  }
+]

@@ -15,19 +15,18 @@ export function Hero() {
           CROSSLINE...
         </p>
         <h1 className="mt-[26px] text-[length:clamp(2.4rem,1.2rem_+_4vw,3.9rem)] leading-[1.12] font-semibold tracking-[-0.025em] text-ink [&_br]:hidden sm:[&_br]:inline">
-          Stock the taste of home
+          The taste of home,
           {' '}<br />
-          your customers ask for.
+          shipped from Sri Lanka.
         </h1>
         <p className="mt-6 max-w-[720px] text-[length:clamp(1rem,0.9rem_+_0.35vw,1.15rem)] leading-[1.6] text-ink">
-          Crossline supplies Sri Lankan grocery shops abroad with Ceylon cinnamon, cloves, black pepper, dry fish,
-          rice flour, Ceylon tea, coffee and certified organic products, plus our own Crossline range and leading Sri
-          Lankan brands. Tell us what you need, we source it, consolidate your order in Colombo, and ship it by sea or
-          air to your door.
+          Living abroad and missing home, or running a shop that sells Sri Lankan groceries? Crossline exports rice,
+          spices, dry fish, Ceylon tea, biscuits and the Sri Lankan brands you know, for your own kitchen or for your
+          shelves. Tell us what you need, we pack it in Colombo, and ship it by sea or air to your door.
         </p>
         <div className="mt-[38px] flex flex-wrap gap-4">
-          <a href="#contact" className={`${button('brown', 'lg')} w-full sm:w-auto`}>
-            Request a Wholesale Quote <Icon name="arrowRight" />
+          <a href="#order" className={`${button('brown', 'lg')} w-full sm:w-auto`}>
+            Order or Get a Quote <Icon name="arrowRight" />
           </a>
           <a href="#shipping" className={`${button('light', 'lg')} w-full sm:w-auto`}>
             <Icon name="compass" /> See How Ordering Works

@@ -37,7 +37,7 @@ export function Footer() {
             </p>
             <p>
               Aristocratic Ceylon spice house and multimodal logistics gateway. Sourcing directly from Southern estates
-              and Kandy gardens, cleared through Colombo Port to global retail networks.
+              and Kandy gardens, cleared through Colombo Port to homes and shops worldwide.
             </p>
             <ul className="mt-6 flex flex-wrap gap-x-4 gap-y-2.5">
               {CERTIFICATIONS.map((c) => (
@@ -101,7 +101,7 @@ export function Footer() {
               </form>
             )}
             <a
-              href="#contact"
+              href="/#contact"
               className="mt-5 inline-flex items-center gap-2 text-[0.78rem] font-semibold tracking-[0.08em] text-[#ffcf80] uppercase hover:text-white"
             >
               <Icon name="arrowRight" size={13} /> Direct Commercial Procurement Portal
@@ -113,9 +113,9 @@ export function Footer() {
           <p>© {new Date().getFullYear()} Crossline Ceylon Ltd. All International Maritime Rights Reserved.</p>
           <ul className="flex flex-wrap gap-x-7 gap-y-2">
             {[
-              ['#shipping', 'Freight Terms (Incoterms 2020)'],
-              ['#faq', 'Phytosanitary Clearance'],
-              ['#faq', 'HS Codes Registry'],
+              ['/#shipping', 'Freight Terms (Incoterms 2020)'],
+              ['/#faq', 'Phytosanitary Clearance'],
+              ['/#faq', 'HS Codes Registry'],
             ].map(([href, label]) => (
               <li
                 key={label}
